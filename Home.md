@@ -8,6 +8,7 @@ The development of the first version of the application was meant to offer an in
 * Allow for integration with more calendar services 
 * Allow for theming 
 * Allow for power users to quickly move scroll to search and updated entered events 
+* Allow note keeping (either as part of task or as a separate entity) 
 
 **Technical**
 * Shift to JavaFX 2.0
