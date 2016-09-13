@@ -7,6 +7,7 @@ The development of the first version of the application was meant to offer an in
 * Allow synching to Google Docs (other additional services considered in future) based on the synching period 
 * Allow for integration with more calendar services 
 * Allow for theming 
+* Allow for power users to quickly move scroll to search and updated entered events 
 
 **Technical**
 * Shift to JavaFX 2.0
